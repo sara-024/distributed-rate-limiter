@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"time"
 
-	"https://github.com"
-	"https://github.com"
-	"https://github.com"
+	"github.com/redis/go-redis/v9"
+	"github.com/sara-024/distributed-rate-limiter/internal/limiter"
+	"github.com/sara-024/distributed-rate-limiter/internal/middleware"
 )
 
 func main() {
