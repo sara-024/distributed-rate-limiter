@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"://github.com"
+	"github.com/sara-024/distributed-rate-limiter/internal/limiter"
 )
 
 type KeyExtractor func(r *http.Request) string
